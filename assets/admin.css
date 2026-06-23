@@ -1,0 +1,57 @@
+.wpspm-wrap {
+	max-width: 1180px;
+}
+
+.wpspm-intro {
+	font-size: 15px;
+}
+
+.wpspm-status {
+	background: #fff;
+	border-left: 4px solid #646970;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 18px 0;
+	padding: 12px 16px;
+}
+
+.wpspm-status.is-ready {
+	border-left-color: #00a32a;
+}
+
+.wpspm-grid {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+}
+
+.wpspm-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	box-sizing: border-box;
+	margin: 0 0 20px;
+	padding: 20px;
+}
+
+.wpspm-panel h2 {
+	margin-top: 0;
+}
+
+.wpspm-panel .regular-text {
+	max-width: 100%;
+}
+
+.wpspm-options {
+	display: grid;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.wpspm-panel .button-secondary {
+	margin-top: 12px;
+}
+
+@media screen and (max-width: 782px) {
+	.wpspm-grid {
+		grid-template-columns: 1fr;
+	}
+}
